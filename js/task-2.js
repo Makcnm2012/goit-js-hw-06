@@ -1,16 +1,8 @@
-function getUsersWithFriend(users, friendName) {
-  if (days.length === 0) {
-    return 0;
-  }
-
-  let totalCalories = 0;
-
-  for (let caloriesInDay of days) {
-    totalCalories += caloriesInDay.calories;
-  }
-
-  return totalCalories / days.length;
-}
+const getUsersWithFriend = (users, friendName) => {
+  return (usersWithFriends = users.filter(user =>
+    user.friends.includes(friendName)
+  ));
+};
 
 const allUsers = [
   {

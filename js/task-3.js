@@ -1,20 +1,5 @@
-sortByDescendingFriendCount(users);
-
-const profile = {
-  username: 'Jacob',
-  playTime: 300,
-
-  changeUsername(newName) {
-    this.username = newName;
-  },
-
-  updatePlayTime(newPlayTime) {
-    this.playTime = newPlayTime;
-  },
-
-  getInfo() {
-    return `${this.username} has ${this.playTime} active hours!`;
-  },
+const sortByDescendingFriendCount = users => {
+  return users.toSorted((a, b) => b.friends.length - a.friends.length);
 };
 
 console.log(
